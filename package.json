@@ -1,0 +1,26 @@
+{
+  "name": "exploracion_espacio",
+  "version": "1.0.0",
+  "description": "Registro de planetas descubiertos en el cosmos",
+  "main": "index.js",
+  "scripts": {
+    "explorar": "node index.js",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "space",
+    "planets",
+    "exploration",
+    "nodejs"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "dependencies": {
+    "cowsay": "^1.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
